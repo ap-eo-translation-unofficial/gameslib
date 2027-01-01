@@ -1357,8 +1357,8 @@
       "TOOFAR": "Pecoj povas moviĝi nur unu spacon samtempe."
     },
     "bricka": {
-      "INITIAL_INSTRUCTIONS": "Elektu intersekciĝon por meti pecon.",
-      "BLOCKED": "Vi ne rajtas meti sur intersekciĝon, kiu havas komunan ĉelon kun la laste metita ŝtono."
+      "INITIAL_INSTRUCTIONS": "Elektu intersekcon por meti pecon.",
+      "BLOCKED": "Vi ne rajtas meti sur intersekcon, kiu havas komunan ĉelon kun la laste metita ŝtono."
     },
     "bridges": {
       "INITIAL_INSTRUCTIONS_FIRST_TURN": "Elektu malplenan spacon (krom la centra) por meti novan bazon, aŭ vi povas preterpasi.",
@@ -1873,11 +1873,11 @@
       "SELECT_MOVE": "Metu sarsenon, metu lintilon, movigu vian druidon, aŭ preterpasu."
     },
     "dvonn": {
-      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekciĝon por meti la sekvan pecon el la vicordo de aranĝo.",
+      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekcon por meti la sekvan pecon el la vicordo de aranĝo.",
       "INITIAL_INSTRUCTIONS": "Klaku unu el viaj stakoj, poste klaku permesitan cellokon.",
       "NO_PASS": "Vi devas fari movon kiam unu disponeblas.",
       "MUST_PASS": "Vi ne havas permesitan movon; via vico estos aŭtomate preterlasita.",
-      "OCCUPIED": "Tiu intersekciĝo jam estas okupita.",
+      "OCCUPIED": "Tiu intersekco jam estas okupita.",
       "EMPTY": "Ne estas stako ĉe {{where}}.",
       "NOT_YOUR_STACK": "Vi rajtas movi nur stakon, kiun vi kontrolas.",
       "INVALID_MOVE": "Tiu glitado ne estas permesita.",
@@ -4216,9 +4216,9 @@
       "INITIAL_INSTRUCTIONS": "Kaptu pecon de la kontraŭulo glitigante unu el viaj stakoj sur ĝin.",
       "INITIAL_INSTRUCTIONS_SECOND": "Faru duan kapton, plifortigu stakon, aŭ premu \"Pasi\".",
       "INITIAL_INSTRUCTIONS_OPENING": "Malferma movo de Blanko: faru unu kapton.",
-      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekciĝon por elekti tipon de peco, poste klaku denove por meti ĝin.",
-      "BLOCKED": "Tiu intersekciĝo ne estas sur la tabulo.",
-      "OCCUPIED": "Tiu intersekciĝo jam estas okupita.",
+      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekcon por elekti tipon de peco, poste klaku denove por meti ĝin.",
+      "BLOCKED": "Tiu intersekco ne estas sur la tabulo.",
+      "OCCUPIED": "Tiu intersekco jam estas okupita.",
       "MUST_CAPTURE_FIRST": "La unua ago de via vico devas esti kapto.",
       "MUST_CAPTURE_OPENING": "La malferma movo devas esti kapto.",
       "INVALID_LEG": "Tiu glitado ne estas permesita.",
@@ -4432,14 +4432,14 @@
       "MUST_BLOCK": "En ludo de tri ludantoj, vi devas bloki venkon de la venonta kontraŭulo, se eblas."
     },
     "yinsh": {
-      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekciĝon por meti ringon el via rezervo.",
+      "INITIAL_INSTRUCTIONS_SETUP": "Klaku malplenan intersekcon por meti ringon el via rezervo.",
       "INITIAL_INSTRUCTIONS": "Klaku unu el viaj ringoj, poste klaku cellokon laŭ linio.",
       "INITIAL_INSTRUCTIONS_ROW": "Forigu la kvin markilojn en la vico, poste forigu unu el viaj ringoj.",
       "INITIAL_INSTRUCTIONS_SEGMENT": "Klaku markilojn por malelekti tiujn ekster la kvin, kiujn vi forigas. Sendu kiam ekzakte kvin en vico restas elstarigitaj.",
       "INITIAL_INSTRUCTIONS_CHOOSE_ROW": "Klaku elstarigitan vicon por elekti kiujn kvin markilojn forigi.",
       "INITIAL_INSTRUCTIONS_REMOVE_RING": "Klaku unu el viaj ringoj por gajni poenton per ĝi.",
-      "BLOCKED": "Tiu intersekciĝo ne estas sur la tabulo.",
-      "OCCUPIED": "Jam estas ringo sur tiu intersekciĝo.",
+      "BLOCKED": "Tiu intersekco ne estas sur la tabulo.",
+      "OCCUPIED": "Jam estas ringo sur tiu intersekco.",
       "MUST_RESOLVE_ROW": "Vi devas kompletigi la forigon de la vico antaŭ ol daŭrigi.",
       "NO_MARKERS": "Ne restas markiloj en la komuna provizo.",
       "NOT_YOUR_RING": "Tio ne estas via ringo."
@@ -4820,7 +4820,7 @@
     "bounce": "Resalto (angle Bounce): Manovru viajn malkonektitajn dampecojn en unu ortangule konektitan tuton.",
     "boxes": "Punktoj kaj Kvadratoj (angle Dots and Boxes): Teritoria ludo, en kiu vi provas kompletigi skatolojn desegnante liniojn inter punktoj. Kiam vi alproprigas skatolon, vi rajtas fari plian movon.",
     "breakthrough": "Trarompo (angle Breakthrough): Unu el la plej simplaj ludoj de la tipo \"atingu la hejman vicon de la kontraŭulo\". Pecoj moviĝas kaj kaptas kiel ŝakaj peonoj. La unua, kiu atingas la alian hejman vicon, gajnas. Ĝi ankaŭ enhavas la variaĵon \"Bombardment\", en kiu oni anstataŭ ordinaraj kaptomovoj povas eksplodigi pecon, detruante ĝin kaj ĉiujn ĉirkaŭajn pecojn.",
-    "bricka": "Konektludo sur speciala tabulo. Meti ŝtonon apud ĉelo, en kiu al vi apartenas la plimulto de la ne-neŭtralaj intersekciĝoj, igas vian ŝtonon neŭtrala. Ankaŭ la intersekciĝoj, kiuj ĉirkaŭas ĉelojn apudajn al la lasta meto, estas blokitaj dum la nuna vico.",
+    "bricka": "Konektludo sur speciala tabulo. Meti ŝtonon apud ĉelo, en kiu al vi apartenas la plimulto de la ne-neŭtralaj intersekcoj, igas vian ŝtonon neŭtrala. Ankaŭ la intersekcoj, kiuj ĉirkaŭas ĉelojn apudajn al la lasta meto, estas blokitaj dum la nuna vico.",
     "bridges": "Pontoj (angle Bridges) estas ludo por du ludantoj sur sesangula tabulo, elpensita de Marc Rebillet. La ludantoj metas bazojn kaj kunligas ilin per pontoj. Venkas la ludanto, kiu havas plej multajn pontpecojn sur la tabulo je la ludofino. Okaze de egaleco venkas tiu kun la pli longa ponto.",
     "btt": "Branĉoj kaj Branĉetoj kaj Dornoj (angle Branches and Twigs and Thorns): Ludo de piramidoj, kiuj branĉiĝas tra ŝaktabulo: vi akiras poentojn kiam kontraŭuloj direktas sin al viaj piramidoj kaj perdas poentojn kiam vi direktas vin al la iliaj.",
     "bug": "Insekto (angle Bug): Plenigu la ekosistemon per viaj insektoj ĝis vi ne plu povas vastiĝi. Dum via vico, metu pecon por komenci novan insekton aŭ kreskigi ekzistantan. Se iu via insekto estas apuda al samforma malamika insekto, ĝi devas manĝi ĝin kaj ricevi kroman kreskon (se la kroma kresko ne eblas, manĝado ne okazas). Tio povas estigi ĉenreagojn. Se pluraj insektoj povas manĝi, vi rajtas decidi, kiuj faros tion kaj laŭ kiu ordo.",
@@ -4970,7 +4970,7 @@
     "orb": "Generatorb estas du-ludanta ludo sur norma ŝaktabulo. La ludantoj komencas en kontraŭaj anguloj kaj provas atingi la generatoran kernon de la kontraŭulo aŭ okupi la plimulton de la ĉeloj sur la frontlinio. Dum la ludo oni povas staki ĝis tri dampecojn en unu spaco. Stakoj de malsamaj altoj kondutas malsame kaj donas interesajn strategiajn eblojn.",
     "ordo": "Ordo estas ludo de la tipo \"atingu la hejman vicon de la kontraŭulo\", en kiu viaj pecoj devas ĉiam resti konektitaj. Pecoj povas moviĝi unuope kaj, en iuj situacioj, grupe. Vi ankaŭ povas venki disigante la grupon de la kontraŭulo tiel, ke ĝi ne plu povas rekonektiĝi.",
     "oust": "Elpelo (angle Oust) estas klasika \"ekster-neniiga\" ludo: la tabulo komence estas malplena kaj la celo estas forigi ĉiujn kontraŭulajn pecojn. Dum via vico vi povas fari plurajn kaptajn metojn se eble, sed devas fini per senkapta meto. Se vi ne povas meti iun pecon, vi devas preterpasi.",
-    "outbound": "Elirado (angle Outbound): Nesimetria ludo sur gootabulo. La defendanto kreskigas grupojn de ŝtonoj, po unu ŝtono por ĉiu grupo dum ĉiu vico, kaj gajnas alportante la kronitan grupon al la rando; la ĉasisto glitigas ŝtonojn ĉirkaŭ la tabulo kaj renversas solajn ŝtonojn de la defendanto por kaptili ĝin.",
+    "outbound": "Elirado (angle Outbound): Nesimetria ludo sur gootabulo. La defendanto kreskigas grupojn de ŝtonoj, po unu ŝtono por ĉiu grupo dum ĉiu vico, kaj gajnas alportante la kronitan grupon al la rando; la ĉasisto glitigas ŝtonojn ĉirkaŭ la tabulo kaj renversas solajn ŝtonojn de la defendanto por kaptiligi ĝin.",
     "oware": "Tradicia okcidentafrika semludo, en kiu vi provas kapti la plej multajn pecojn.",
     "owlman": "Strighomo (angle Owlman) estas malsimetria ludo, en kiu profesoro kaj liaj asistantoj provas trovi la mitan Strighomon kaj lian neston, dum Strighomo provas fortimigi ĉiujn el la arbaro.",
     "pacru": "Teritoriregada ludo, en kiu direktitaj pecoj navigas subdividitan tabulon por alproprigi ĉelojn.",
@@ -5018,7 +5018,7 @@
     "scaffold": "Skafaldo (angle Scaffold) estas konektludo sen remizoj, ludata per ŝtonoj sur la intersekcoj de kvadrata krado kiel en Goo. Nigro provas konekti la norda-sudan randojn per orta grupo, Blanko la orienta-okcidentajn. Dum via vico, metu ŝtonon de via koloro sur malplenan punkton. Poste, se eble, metu samkoloran ŝtonon sur malplenan punkton ortangule apudan al du samkoloraj grupoj, kaj daŭrigu tiajn metojn ĝis neniu plu eblas.",
     "scribe": "Skribisto (angle Scribe): Skribil-kaj-papera ludo sur superkrado 9×9 el naŭ minikradoj 3×3. Venku en plej multaj minikradoj aŭ, en la altnivela ludo, formu el viaj venkoj la plej altvaloran superglifon.",
     "sentinel": "Sentinelo (angle Sentinel) estas gardoludo kun semmekanismo kaj stakoj. En gardoludo iu pozicio de la tabulo devas ĉiam havi vidlinion al iuj aŭ ĉiuj pecoj de la ludanto. En Sentinelo la ludantoj devas vidi la centron de la tabulo je la fino de ĉiu sia vico.",
-    "serpent": "Serpento (angle Serpent): Senremiza ekstermoludo sur seslatera tabulo: metu izolitajn ŝtonojn aŭ glitigu serpentojn laŭ postvivaj vojoj por kapti mortajn malamikajn grupojn.",
+    "serpent": "Serpento (angle Serpent): Senremiza ekstermoludo sur seslatera tabulo: metu izolitajn ŝtonojn aŭ glitigu serpentojn laŭ supervivaj vojoj por kapti mortajn malamikajn grupojn.",
     "shapechess": "Formŝako (angle Shape Chess) estas ludo, en kiu la ludantoj uzas siajn pecojn por krei aksosimetriajn formojn. Per tri specoj de agoj (metoj, saltoj kaj puŝoj), ili provas krei simetriajn grupojn de almenaŭ ses pecoj; pli grandaj grupoj valoras pli da poentoj.",
     "shifty": "Ŝovema (angle Shifty): Konektludo, en kiu vi aŭ metu pecon ortangule apud amika peco, aŭ movu unu el viaj pecoj per ŝakreĝina movo al loko ortangule apuda al amika peco sed ne al iu alia amika peco. Kructranĉoj estas malpermesitaj. Gajnas la ludanto, kiu formas ortan aŭ diagonalan vojon konektantan siajn du flankojn.",
     "siegeofj": "Sieĝo de Jacynth (angle Siege of Jacynth): Metu kartojn, kiuj reprezentas armeojn, por premi segmentojn de la muro ĉirkaŭ la urbo Jacynth. Premu plej forte sur plej multaj segmentoj por venki.",
@@ -10542,8 +10542,8 @@
     },
     "serpent": {
       "hide-survival-paths": {
-        "name": "Kaŝi postvivajn vojojn",
-        "description": "Montri nur cellokojn de movoj, sen liniaj markiloj de postvivaj vojoj."
+        "name": "Kaŝi supervivajn vojojn",
+        "description": "Montri nur cellokojn de movoj, sen liniaj markiloj de supervivaj vojoj."
       }
     },
     "skisma": {
